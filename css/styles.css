@@ -1,0 +1,38 @@
+:root{
+	--bg:#0b0710;
+	--card:#111018;
+	--accent1:#ffb3c6;
+	--accent2:#8ec5ff;
+	--muted:#cfc8d4;
+}
+*{box-sizing:border-box}
+body{font-family:Montserrat,Arial,Helvetica,sans-serif;margin:0;color:var(--muted);background:radial-gradient(ellipse at top left,#1a1320 0%,#060409 60%);-webkit-font-smoothing:antialiased}
+.site-header{padding:1rem 1rem 2rem;color:var(--muted)}
+.nav{display:flex;justify-content:space-between;align-items:center;max-width:1100px;margin:0 auto}
+.brand{font-weight:800;color:var(--accent1);text-decoration:none;font-family:Playfair Display,serif}
+.nav-links{list-style:none;padding:0;margin:0;display:flex;gap:1rem}
+.nav-links a{text-decoration:none;color:var(--muted);opacity:.9}
+.festival-hero{max-width:1100px;margin:1.2rem auto;display:flex;gap:2rem;align-items:center}
+.hero-left{flex:1}
+.hero-right{width:220px}
+.hero-img{width:100%;height:auto;filter:drop-shadow(0 6px 20px rgba(0,0,0,.6))}
+.hero-left h1{font-family:Playfair Display,serif;font-size:3rem;margin:0;color:var(--accent1)}
+.subtitle{margin:.4rem 0 1rem;color:var(--accent2)}
+.countdown{font-weight:700;background:linear-gradient(90deg,rgba(255,179,198,0.06),rgba(142,197,255,0.04));padding:.6rem 1rem;border-radius:10px;display:inline-block;margin-bottom:1rem;color:var(--muted)}
+.hero-cta{display:flex;gap:.8rem;margin-top:.8rem}
+.btn{background:linear-gradient(90deg,var(--accent1),var(--accent2));color:#111;padding:.6rem 1rem;border-radius:999px;text-decoration:none;font-weight:700}
+.btn.ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted)}
+.section{max-width:1100px;margin:2rem auto;padding:0 1rem}
+.section h2{color:var(--accent1);font-family:Playfair Display,serif}
+.lineup .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem;margin-top:1rem}
+.card{background:linear-gradient(180deg,rgba(255,255,255,0.02),rgba(255,255,255,0.01));padding:1rem;border-radius:12px;color:var(--muted);text-align:center}
+.card img{width:80px;height:80px;object-fit:cover;border-radius:50%;margin-bottom:.6rem}
+.agenda .schedule{display:flex;flex-direction:column;gap:1rem;margin-top:1rem}
+.agenda .day{background:var(--card);padding:1rem;border-radius:10px}
+.agenda .time{display:inline-block;width:70px;color:var(--accent2);font-weight:700}
+.rsvp input, .rsvp select, .rsvp textarea{background:#0b0b0d;border:1px solid rgba(255,255,255,0.03);color:var(--muted)}
+label{display:block;margin:.6rem 0}
+input,select,textarea{width:100%;padding:.6rem;border-radius:8px}
+button{background:linear-gradient(90deg,var(--accent1),var(--accent2));color:#111;border:none;padding:.7rem 1rem;border-radius:8px;cursor:pointer}
+.site-footer{text-align:center;padding:1.2rem;color:#999;background:transparent}
+@media(min-width:900px){.festival-hero{align-items:flex-end}.hero-left h1{font-size:4rem}}

@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Nuestra Boda</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;600;800&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header festival">
+    <nav class="nav">
+      <a class="brand" href="#">Nuestra Boda • Festival</a>
+      <ul class="nav-links">
+        <li><a href="#lineup">Lineup</a></li>
+        <li><a href="#agenda">Agenda</a></li>
+        <li><a href="#info">Info</a></li>
+        <li><a href="#rsvp">RSVP</a></li>
+      </ul>
+    </nav>
+    <div class="festival-hero">
+      <div class="hero-left">
+        <h1>Festival de Amor</h1>
+        <p class="subtitle">12–13 Junio 2026 — Campo Libre, Ciudad</p>
+        <div id="countdown" class="countdown" aria-live="polite">Cargando cuenta atrás...</div>
+        <div class="hero-cta">
+          <a class="btn" href="#agenda">Ver Agenda</a>
+          <a class="btn ghost" href="#lineup">Ver Lineup</a>
+        </div>
+      </div>
+      <div class="hero-right">
+        <img src="assets/hero.svg" alt="Ilustración festival" class="hero-img">
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="lineup" class="section lineup">
+      <h2>Lineup</h2>
+      <p>Artistas y actividades confirmadas — dos días de música, performance y rituales.</p>
+      <div class="cards">
+        <article class="card">
+          <img src="assets/hero.svg" alt="DJ Sol" />
+          <h3>DJ Sol</h3>
+          <p>Set nocturno — ritmo térmico</p>
+        </article>
+        <article class="card">
+          <img src="assets/hero.svg" alt="Tribu Sonora" />
+          <h3>Tribu Sonora</h3>
+          <p>Performance acústico</p>
+        </article>
+        <article class="card">
+          <img src="assets/hero.svg" alt="Ceremonia" />
+          <h3>Ceremonia Central</h3>
+          <p>Ceremonia y ritual al atardecer</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="agenda" class="section agenda">
+      <h2>Agenda</h2>
+      <p>Programa por horas — consulta dónde estar cada momento.</p>
+      <div class="schedule">
+        <div class="day">
+          <h4>Sábado, 12 Junio</h4>
+          <ul>
+            <li><span class="time">15:00</span> Apertura de puertas</li>
+            <li><span class="time">17:00</span> Ceremonia central</li>
+            <li><span class="time">19:00</span> Tribu Sonora — Plaza Principal</li>
+            <li><span class="time">22:00</span> DJ Sol — Escenario Noche</li>
+          </ul>
+        </div>
+        <div class="day">
+          <h4>Domingo, 13 Junio</h4>
+          <ul>
+            <li><span class="time">10:00</span> Yoga matutino</li>
+            <li><span class="time">13:00</span> Almuerzo comunitario</li>
+            <li><span class="time">16:00</span> Cierre y despedida</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="info" class="section">
+      <h2>Información práctica</h2>
+      <ul>
+        <li>Ubicación: Campo Libre — Coordenadas en mapa</li>
+        <li>Trae ropa cómoda y linterna para la noche</li>
+        <li>Contacto organizadores: +34 600 000 000</li>
+      </ul>
+    </section>
+
+    <section id="rsvp" class="section rsvp">
+      <h2>RSVP</h2>
+      <form id="rsvp-form" name="rsvp" method="POST" data-netlify="true" data-netlify-honeypot="bot-field">
+        <input type="hidden" name="form-name" value="rsvp">
+        <p class="screen-reader-only" style="display:none;">
+          <label>Si eres humano, deja este campo vacío: <input name="bot-field" /></label>
+        </p>
+        <label>Nombre
+          <input type="text" name="name" required>
+        </label>
+        <label>Correo
+          <input type="email" name="email" required>
+        </label>
+        <label>Asistirá?
+          <select name="attending" required>
+            <option value="">--</option>
+            <option value="yes">Sí</option>
+            <option value="no">No</option>
+          </select>
+        </label>
+        <label>Número de acompañantes
+          <input type="number" name="guests" min="0" value="0">
+        </label>
+        <label>Mensaje (opcional)
+          <textarea name="message" rows="3"></textarea>
+        </label>
+        <button type="submit">Enviar RSVP</button>
+      </form>
+      <div id="rsvp-result" class="rsvp-result" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© Nosotros — ¡Gracias por acompañarnos!</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+[build]
+  publish = "."
+  functions = "functions"
+
+[context.production.environment]
+# Example: define here or in Netlify UI
+# SENDGRID_API_KEY = "..."
+# SENDER_EMAIL = "no-reply@tudominio.com"
+# RECIPIENT_EMAIL = "tu@correo.com"
+
+[dev]
+  command = ""
+  port = 8888
